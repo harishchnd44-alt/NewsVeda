@@ -1,0 +1,7 @@
+{
+  "name": "Copy of NewsVeda",
+  "description": "A real-time AI news aggregator and fact-checker powered by Gemini 2.5 Flash with Google Search Grounding. Stay informed with cited sources and verifiable truth.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
